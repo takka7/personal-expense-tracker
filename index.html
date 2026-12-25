@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Expense Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <h1>Expense Tracker</h1>
+      <p>Manage your money with ease</p>
+    </header>
+
+    <section class="summary">
+      <div class="card">
+        <h3>Total Expenses</h3>
+        <h2 id="total">₹0.00</h2>
+      </div>
+
+      <div class="card">
+        <h3>This Month</h3>
+        <h2 id="monthly">₹0.00</h2>
+      </div>
+
+      <div class="card">
+        <h3>Total Entries</h3>
+        <h2 id="count">0</h2>
+      </div>
+    </section>
+
+    <section class="form-section">
+      <h2>Add New Expense</h2>
+
+      <form id="expenseForm">
+        <input
+          type="text"
+          id="title"
+          placeholder="Expense name"
+          maxlength="60"
+          required
+        >
+
+        <input
+          type="number"
+          id="amount"
+          placeholder="Amount (₹)"
+          min="0.01"
+          max="100000000"
+          step="0.01"
+          required
+        >
+
+        <select id="category" required>
+          <option value="">Select category</option>
+          <option>Food</option>
+          <option>Travel</option>
+          <option>Shopping</option>
+          <option>Bills</option>
+          <option>Education</option>
+          <option>Other</option>
+        </select>
+
+        <input type="date" id="date" required>
+
+        <button type="submit">Add Expense</button>
+      </form>
+    </section>
+
+    <section class="list-section">
+      <div class="list-header">
+        <h2>Recent Expenses</h2>
+        <input
+          type="search"
+          id="search"
+          placeholder="Search expenses..."
+        >
+      </div>
+
+      <div id="expenseList"></div>
+      <p id="emptyMessage">No expenses added yet.</p>
+    </section>
+
+    <footer>
+      <p>Personal Expense Tracker · Open Source Project</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

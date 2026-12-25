@@ -1,0 +1,187 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f3f5f9;
+  color: #202938;
+  padding: 30px 15px;
+}
+
+.container {
+  max-width: 950px;
+  margin: auto;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+header h1 {
+  font-size: 32px;
+  color: #3157d5;
+}
+
+header p {
+  color: #737d8c;
+  margin-top: 8px;
+}
+
+.summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.card, .form-section, .list-section {
+  background: white;
+  padding: 22px;
+  border-radius: 14px;
+  box-shadow: 0 3px 15px rgba(0,0,0,0.05);
+}
+
+.card h3 {
+  font-size: 14px;
+  color: #737d8c;
+  margin-bottom: 12px;
+}
+
+.card h2 {
+  font-size: 25px;
+  color: #3157d5;
+  overflow-wrap: anywhere;
+}
+
+.form-section, .list-section {
+  margin-bottom: 22px;
+}
+
+.form-section h2, .list-section h2 {
+  margin-bottom: 18px;
+}
+
+form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+input, select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #dce1e9;
+  border-radius: 8px;
+  font-size: 14px;
+  background: white;
+  color: #202938;
+}
+
+button {
+  border: none;
+  border-radius: 8px;
+  padding: 13px;
+  background: #3157d5;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background: #2445b3;
+}
+
+.list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.list-header input {
+  max-width: 240px;
+}
+
+.expense {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 0;
+  border-bottom: 1px solid #edf0f4;
+}
+
+.expense h3 {
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+
+.expense p {
+  font-size: 13px;
+  color: #737d8c;
+}
+
+.expense-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.expense-right strong {
+  white-space: nowrap;
+}
+
+.delete-btn {
+  background: #e84c4c;
+  padding: 9px 12px;
+}
+
+.delete-btn:hover {
+  background: #c93232;
+}
+
+#emptyMessage {
+  text-align: center;
+  color: #8993a1;
+  padding: 25px;
+}
+
+footer {
+  text-align: center;
+  color: #8993a1;
+  font-size: 13px;
+  padding: 15px;
+}
+
+@media (max-width: 600px) {
+  .summary {
+    grid-template-columns: 1fr;
+  }
+
+  form {
+    grid-template-columns: 1fr;
+  }
+
+  .list-header {
+    align-items: stretch;
+  }
+
+  .list-header input {
+    max-width: 100%;
+  }
+
+  .expense {
+    align-items: flex-start;
+  }
+
+  .expense-right {
+    flex-direction: column;
+    align-items: flex-end;
+  }
+}
